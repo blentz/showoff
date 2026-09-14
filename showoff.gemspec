@@ -25,7 +25,7 @@ Gem::Specification.new do |s|
   s.add_dependency      "htmlentities",      "~> 4.4"
   s.add_dependency      "i18n",              "~> 1.14"
   s.add_dependency      "iso-639",           "~> 0.3"
-  s.add_dependency      "json",              "~> 2.18"
+  s.add_dependency      "json",              ">= 2.18", "< 4.0"
   # Security: nokogiri >= 1.18.9 for libxml2/libxslt CVE fixes (requires Ruby >= 3.1.0)
   s.add_dependency      "nokogiri",          ">= 1.18.9"
   s.add_dependency      "parslet",           "~> 2.0"
